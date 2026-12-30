@@ -9,8 +9,8 @@ Chile's course platform: the iOS version of
 [Sailer for Android](https://github.com/svandich/sailer-android). It shows the site's
 sections as native screens; what has none opens in the real site.
 
-**Status:** written, not yet run. The part that reads the site is built and
-tested; the screens have not been compiled with Xcode or tried on a device yet.
+**Status:** early. It runs on an iPhone and signs in with a real account, but much
+of it hasn't been tried on a device yet, sending anything included.
 See [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md#whats-been-checked).
 
 ## What it does

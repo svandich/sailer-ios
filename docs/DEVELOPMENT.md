@@ -58,19 +58,25 @@ The tests' pages are made up. **Never add real pages: they carry people's data.*
 
 ## What's been checked
 
-Written on Linux, without Xcode:
+On an iPhone 15 with iOS 26.2, built with Xcode 26.3, scheme
+**Sailer (sólo lectura)**, on 2026-12-30:
 
-- `SailerKit` builds, and its tests pass, on Linux. They haven't run on iOS.
-- `Sailer/` type-checks against hand-written declarations of the Apple frameworks
-  and SwiftDraw. That finds wrong names and types in Sailer's own code, but not a
-  wrong idea of an Apple API. Expect some errors in the first Xcode build.
-- `OpenInSailer/` has only been checked for syntax, not against those declarations.
-  XcodeGen makes the project with it embedded in the app.
-- Nothing has been seen on a screen, and no request has been made to the site.
+- A full sign-in with a real account. The bot check passed on its own, without
+  showing the page.
+- The side menu, in the light theme: scrolled from top to bottom, and six of its
+  rows opened.
+- *Ver en el sitio* from the calendar, mail, assignments, two courses and a
+  community: the pages finish loading with no script error of their own.
 
-To try first, as they depend most on how iOS behaves: signing in and recovering
-an expired session; swiping back from a page; long forum threads; sending a form
-with files; the QR scanner; "Abrir en Sailer" from Safari and WhatsApp, with the
+`SailerKit`'s tests pass on Linux and macOS. There's none for the script that keeps
+the site from taking Sailer for its own app (`SiteScripts.notTheirApp`).
+
+Not tried on a device: sending anything (that scheme doesn't let the native pages),
+the QR scanner, dark mode, the other themes and iPad.
+
+To try first, as they depend most on how iOS behaves: recovering an expired
+session; swiping back from a page; long forum threads; sending a form with files;
+the QR scanner; "Abrir en Sailer" from Safari and WhatsApp, with the
 app closed, open and signed out; reporting a problem, with and without an account in
 Mail, and after a crash (MetricKit has never been seen delivering one here); changing the icon with the theme.
 
